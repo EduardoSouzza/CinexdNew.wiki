@@ -1,0 +1,2 @@
+Para gerar as recomendações de filmes é necessário ter cadastrado um perfil no cadastro de cliente, depois é clicar em gerar recomendações no menu inciar para verificar os filme recomendados para o usuário, o topo da lista mostra o mais recomendado, a lista é organizada de forma decrescente.
+ 
